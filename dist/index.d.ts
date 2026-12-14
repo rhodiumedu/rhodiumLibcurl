@@ -1,18 +1,18 @@
 import type { RawHeaders, TransferrableResponse, ProxyTransport } from "@mercuryworkshop/proxy-transports";
-export type LibcurlClientOptions = {
+export type RHcurlOptions = {
     wisp: string;
     websocket?: string;
     proxy?: string;
     transport?: string;
     connections?: Array<number>;
 };
-export default class LibcurlClient implements ProxyTransport {
+export default class RHcurl implements ProxyTransport {
     session: any;
     wisp: string;
     proxy?: string;
     transport?: string;
     connections?: Array<number>;
-    constructor(options: LibcurlClientOptions);
+    constructor(options: RHcurlOptions);
     init(): Promise<void>;
     ready: boolean;
     meta(): Promise<void>;
@@ -22,4 +22,4 @@ export default class LibcurlClient implements ProxyTransport {
         (code: number, reason: string) => void
     ];
 }
-export { LibcurlClient };
+export { RHcurl };

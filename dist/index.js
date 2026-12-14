@@ -21,8 +21,8 @@ var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: tru
 // src/main.ts
 var main_exports = {};
 __export(main_exports, {
-  LibcurlClient: () => LibcurlClient,
-  default: () => LibcurlClient
+  RHcurl: () => RHcurl,
+  default: () => RHcurl
 });
 module.exports = __toCommonJS(main_exports);
 
@@ -6413,7 +6413,7 @@ Several C libraries are used, and their licenses are listed below:
 })();
 
 // src/main.ts
-var LibcurlClient = class {
+var RHcurl = class {
   session;
   wisp;
   proxy;

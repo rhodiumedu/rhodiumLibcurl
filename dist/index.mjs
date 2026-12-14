@@ -6392,7 +6392,7 @@ Several C libraries are used, and their licenses are listed below:
 })();
 
 // src/main.ts
-var LibcurlClient = class {
+var RHcurl = class {
   session;
   wisp;
   proxy;
@@ -6498,6 +6498,6 @@ var LibcurlClient = class {
   }
 };
 export {
-  LibcurlClient,
-  LibcurlClient as default
+  RHcurl,
+  RHcurl as default
 };
